@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- **ScaleFindrSTO corporate handoff:** All Three.js Wf / asymmetric / Tfw schematic pins, panels, scene cores, geometry modules, and related tests. Dependencies `three` and `@types/three`. Agent skill trees (`.cursor/`, `.impeccable/`), `docs/superpowers/`, `features/`, `WORKFLOW.md`, and `ScaleFinderPurpose.md` (purpose merged into `README.md`). The app is polygon import, map, Toolbox, multi-polygon session, PNG snapshot, and UTM export only.
+
 ### Added
 
 - Schematic camera frame helpers: `fitDistance`, `ZoomLimits`, optional limits on `zoomDistance`, `clampTargetInsideSphere`, and `frameCameraKeepingDirection` in `schematicFrame.ts`.
